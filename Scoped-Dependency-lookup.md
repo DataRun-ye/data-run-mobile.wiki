@@ -20,7 +20,7 @@ The current implementation of [FormInstance](https://github.com/DataRun-ye/data-
 ### Issues Encountered:
 
 - `SectionInstance` as a root parent, representing the form, it has properties that are required like name, `FieldTemplate`, which only elements of the form have. Temporarily assigning name to empty, `FieldTemplate` to a new `FieldTemplate` with random value.
-- repeat sections items need to load lazy, registering for their dependencies outside the repeat and listening for their changes.
+- repeat sections items need to go through the process (registering for their dependencies, binding, deciding...etx) lazy.
 
 ### Improvements/Next Steps:
 
