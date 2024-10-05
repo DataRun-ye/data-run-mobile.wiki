@@ -31,20 +31,11 @@ The current implementation of [FormInstance](https://github.com/DataRun-ye/data-
 - [**repeat sections**](https://www.notion.so/114478a2374e80f7a29cc1361c37e8d7?pvs=21) need special handling: the lookup should prioritize dependencies inside the same repeated instance before looking upwards or globally. Incorporate indexed lookup. *(e.g `0.dependencyName`, `1.dependencyName`...)*
 - [**Caching resolved dependencies**](https://www.notion.so/Resolving-dependencies-bind-evaluation-context-Action-behaviors-114478a2374e80e981dcd8b7c0fd1bca?pvs=21)
 
-### Dependencies/References:
-
-*Note any other elements, libraries, or tools that this task depends on or interacts with.*
-
-- [current commit](https://github.com/DataRun-ye/data-run-mobile/tree/27ea60eef7c7baa4555248bf7a3c8db658a9f80e)
-
-- [*Abstract Form elements model**](https://www.notion.so/Abstract-Form-elements-model-964684b1314345d8aa9a3754b00894b8?pvs=21)
-- [*Resolving dependencies | bind evaluation context | Action behaviors*](https://www.notion.so/Resolving-dependencies-bind-evaluation-context-Action-behaviors-114478a2374e80e981dcd8b7c0fd1bca?pvs=21).
-- [*Dependencies listening and registration*](https://www.notion.so/Dependencies-listening-and-registration-114478a2374e80d6af54deb055b42b7b?pvs=21)
-
 ### Related Tasks/Dependencies/References: 
 
 *Note any other elements, libraries, or tools that this task depends on or interacts with.* Some Referencing My Quick unorganized-unfiltered notes at notion.. preparing them to a more coherent narrative that i will share in this wiki.
 
-- **[Abstract Form elements model](https://www.notion.so/Abstract-Form-elements-model-964684b1314345d8aa9a3754b00894b8?pvs=21)**
-- **[Resolving dependencies | bind evaluation context | Action behaviors](https://www.notion.so/Resolving-dependencies-bind-evaluation-context-Action-behaviors-114478a2374e80e981dcd8b7c0fd1bca?pvs=21)**
-- **[Dependencies listening and registration](https://www.notion.so/Dependencies-listening-and-registration-114478a2374e80d6af54deb055b42b7b?pvs=21)**
+- [current commit](https://github.com/DataRun-ye/data-run-mobile/tree/27ea60eef7c7baa4555248bf7a3c8db658a9f80e)
+- [*Abstract Form elements model**](https://www.notion.so/Abstract-Form-elements-model-964684b1314345d8aa9a3754b00894b8?pvs=21)
+- [*Resolving dependencies | bind evaluation context | Action behaviors*](https://www.notion.so/Resolving-dependencies-bind-evaluation-context-Action-behaviors-114478a2374e80e981dcd8b7c0fd1bca?pvs=21).
+- [*Dependencies listening and registration*](https://www.notion.so/Dependencies-listening-and-registration-114478a2374e80d6af54deb055b42b7b?pvs=21)
