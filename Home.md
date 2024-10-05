@@ -30,3 +30,11 @@ Rearranging the progress log as a wiki, sharing here long-form content about the
 
 
 ![373481113-4b8cd519-ff36-4afe-a1a7-4c2b4503d7a9](https://github.com/user-attachments/assets/1e01f368-c5c2-4d39-9b79-cb2205accf1b)
+
+### Related Tasks/Dependencies/References: 
+
+*Note any other elements, libraries, or tools that this task depends on or interacts with.* Some Referencing My Quick unorganized-unfiltered notes at notion.. preparing them to a more coherent narrative that i will share in this wiki.
+
+- **[Scopped Depenedncis lookup](https://github.com/DataRun-ye/data-run-mobile/wiki/Scoped-Dependency-lookup)**
+- **[Resolving dependencies | bind evaluation context | Action behaviors](https://www.notion.so/Resolving-dependencies-bind-evaluation-context-Action-behaviors-114478a2374e80e981dcd8b7c0fd1bca?pvs=21)**
+- **[Dependencies listening and registration](https://www.notion.so/Dependencies-listening-and-registration-114478a2374e80d6af54deb055b42b7b?pvs=21)**
